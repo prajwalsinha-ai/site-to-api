@@ -1,0 +1,7 @@
+{
+  "name": "site-to-api",
+  "description": "Website to Python API client from HAR traffic, no LLM, secrets redacted",
+  "version": "0.1.0",
+  "author": { "name": "Prajwal Sinha" },
+  "skills": ["./skills/site-to-api"]
+}
