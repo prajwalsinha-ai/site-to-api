@@ -1,0 +1,11 @@
+{
+  "name": "site-to-api",
+  "owner": { "name": "Prajwal Sinha" },
+  "plugins": [
+    {
+      "name": "site-to-api",
+      "source": "./",
+      "description": "Turn websites into API clients from their own traffic"
+    }
+  ]
+}
