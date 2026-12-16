@@ -1,0 +1,14 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pytest
+      - run: python -m pytest test_site_api.py -q
+      - run: python site_api.py inspect examples/sample.har
+      - run: python site_api.py generate examples/sample.har --out /tmp/client.py
